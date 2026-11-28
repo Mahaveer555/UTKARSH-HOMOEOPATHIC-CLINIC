@@ -4325,11 +4325,47 @@ textarea.form-control {
   flex-direction: column;
   align-items: center;
   padding: 16px 12px;
-  transition: transform 0.25s ease;
+  transition: transform 0.3s ease;
 }
 
 .kridha-spec-col:hover {
-  transform: translateY(-4px);
+  transform: translateY(-6px);
+}
+
+.kridha-spec-img-wrap {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  padding: 4px;
+  background: #ffffff;
+  border: 3.5px solid #ee9a1b;
+  box-shadow: 0 8px 20px rgba(140, 69, 27, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+
+.kridha-spec-circle-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+  display: block;
+}
+
+.kridha-spec-col:hover .kridha-spec-img-wrap {
+  border-color: #8c451b;
+  box-shadow: 0 12px 28px rgba(238, 154, 27, 0.35);
+  transform: scale(1.04);
+}
+
+.kridha-spec-col:hover .kridha-spec-circle-img {
+  transform: scale(1.08);
 }
 
 .kridha-spec-icon-box {
@@ -4354,6 +4390,82 @@ textarea.form-control {
   font-size: 0.85rem;
   color: #64748b;
   line-height: 1.5;
+}
+
+/* Common Conditions Grid (Replica of Reference Image) */
+.kridha-conditions-showcase {
+  margin-top: 55px;
+  padding-top: 45px;
+  border-top: 1px solid #f0e2d5;
+}
+
+.kridha-conditions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px 24px;
+  margin-top: 24px;
+}
+
+.kridha-condition-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.kridha-condition-circle-wrap {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  padding: 4px;
+  background: #ffffff;
+  border: 3.5px solid #ee9a1b;
+  box-shadow: 0 8px 20px rgba(140, 69, 27, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 14px;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.kridha-condition-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+  display: block;
+}
+
+.kridha-condition-title {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #2a170e;
+  margin: 0;
+  line-height: 1.35;
+  transition: color 0.3s ease;
+}
+
+.kridha-condition-item:hover {
+  transform: translateY(-5px);
+}
+
+.kridha-condition-item:hover .kridha-condition-circle-wrap {
+  border-color: #8c451b;
+  box-shadow: 0 14px 28px rgba(238, 154, 27, 0.35);
+  transform: scale(1.04);
+}
+
+.kridha-condition-item:hover .kridha-condition-img {
+  transform: scale(1.08);
+}
+
+.kridha-condition-item:hover .kridha-condition-title {
+  color: #8c451b;
 }
 
 /* 6. Advanced Treatments / Services Cards (Matches Image 3 & 4) */
