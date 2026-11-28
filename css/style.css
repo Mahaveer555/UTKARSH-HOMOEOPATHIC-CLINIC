@@ -4489,7 +4489,43 @@ textarea.form-control {
 .kridha-service-card:hover {
   transform: translateY(-5px);
   border-color: #8c451b;
-  box-shadow: 0 12px 30px rgba(18, 104, 181, 0.12);
+  box-shadow: 0 14px 32px rgba(140, 69, 27, 0.15);
+}
+
+.kridha-card-img-wrap {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  padding: 3px;
+  background: #ffffff;
+  border: 3px solid #ee9a1b;
+  box-shadow: 0 6px 18px rgba(140, 69, 27, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 20px;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+
+.kridha-card-real-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+  display: block;
+}
+
+.kridha-service-card:hover .kridha-card-img-wrap {
+  border-color: #8c451b;
+  transform: translateY(-3px) scale(1.08);
+  box-shadow: 0 10px 24px rgba(238, 154, 27, 0.35);
+}
+
+.kridha-service-card:hover .kridha-card-real-img {
+  transform: scale(1.12);
 }
 
 .kridha-card-icon-wrap {
