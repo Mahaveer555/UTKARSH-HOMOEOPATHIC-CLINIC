@@ -1618,41 +1618,219 @@ transition: all 0.25s ease;
 .doctor-main-img {
   width: 100%;
   border-radius: 20px;
-  box-shadow: var(--shadow-xl);
-  border: 2px solid rgba(213, 178, 99, 0.3);
+  box-shadow: 0 16px 40px rgba(140, 69, 27, 0.16), 0 0 30px rgba(238, 154, 27, 0.22);
+  border: 2.5px solid #ee9a1b;
   object-fit: cover;
   object-position: center top;
   height: 540px;
+  transition: all 0.4s ease;
+}
+
+.doctor-image-container:hover .doctor-main-img {
+  box-shadow: 0 20px 48px rgba(140, 69, 27, 0.22), 0 0 40px rgba(238, 154, 27, 0.35);
+  transform: translateY(-4px);
 }
 
 .doctor-experience-tag {
   position: absolute;
-  bottom: 20px;
-  left: 20px;
-  background: rgba(17, 40, 29, 0.92);
-  backdrop-filter: blur(8px);
-  color: var(--gold-light);
-  padding: 12px 18px;
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-lg);
-  border: 1px solid rgba(213, 178, 99, 0.5);
+  bottom: 24px;
+  left: 24px;
+  background: linear-gradient(135deg, rgba(92, 42, 14, 0.94) 0%, rgba(140, 69, 27, 0.94) 100%);
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  padding: 14px 22px;
+  border-radius: 14px;
+  box-shadow: 0 10px 28px rgba(140, 69, 27, 0.4), 0 0 18px rgba(238, 154, 27, 0.35);
+  border: 2px solid #ee9a1b;
   text-align: center;
   z-index: 2;
+  transition: all 0.3s ease;
+}
+
+.doctor-experience-tag:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 14px 34px rgba(140, 69, 27, 0.5), 0 0 24px rgba(238, 154, 27, 0.5);
 }
 
 .doctor-experience-tag .years {
   font-family: var(--font-heading);
-  font-size: 2rem;
-  font-weight: 700;
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: #ffb833;
   display: block;
   line-height: 1;
+  text-shadow: 0 0 12px rgba(238, 154, 27, 0.5);
+  margin-bottom: 4px;
 }
 
 .doctor-experience-tag .label {
-  font-size: 0.72rem;
+  font-size: 0.76rem;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
-  color: #dfd7c5;
+  letter-spacing: 0.8px;
+  color: #fff5eb;
+  display: block;
+}
+
+.doctor-badge-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff5eb;
+  color: #8c451b;
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 8px 18px;
+  border-radius: 24px;
+  border: 1.5px solid #ee9a1b;
+  box-shadow: 0 2px 10px rgba(238, 154, 27, 0.2);
+  margin-bottom: 12px;
+}
+
+.doctor-badge-tag i {
+  color: #ee9a1b;
+  font-size: 1rem;
+}
+
+.doctor-spotlight-heading {
+  font-family: var(--font-heading);
+  font-size: 2.35rem;
+  font-weight: 800;
+  color: #8c451b;
+  margin-bottom: 18px;
+  line-height: 1.25;
+}
+
+.highlight-gold-gradient {
+  color: #ee9a1b;
+  position: relative;
+  display: inline-block;
+}
+
+.doctor-gov-highlight-card {
+  background: linear-gradient(135deg, #fffcf8 0%, #fff6ec 100%);
+  border: 1.5px solid #ee9a1b;
+  border-left: 5px solid #ee9a1b;
+  border-radius: 14px;
+  padding: 18px 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 20px rgba(238, 154, 27, 0.16), 0 2px 6px rgba(140, 69, 27, 0.05);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.doctor-gov-highlight-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(238, 154, 27, 0.25);
+}
+
+.doctor-gov-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  color: #8c451b;
+  background: #fff0df;
+  padding: 4px 12px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  border: 1px solid rgba(238, 154, 27, 0.4);
+}
+
+.doctor-gov-badge i {
+  color: #ee9a1b;
+}
+
+.doctor-gov-text {
+  font-size: 0.98rem;
+  color: #2a170e;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.gov-highlight-role {
+  color: #8c451b;
+  font-weight: 700;
+}
+
+.gov-highlight-loc {
+  color: #2a170e;
+  font-weight: 700;
+}
+
+.doctor-lead-bio {
+  font-size: 1rem;
+  color: #3f2a1d;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.doctor-lead-bio strong {
+  color: #2a170e;
+  font-weight: 700;
+}
+
+.doctor-milestones-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.doctor-milestone-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #ffffff;
+  border: 1.5px solid #f3e6d8;
+  border-radius: 12px;
+  padding: 12px 18px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 2px 8px rgba(140, 69, 27, 0.04);
+}
+
+.doctor-milestone-card:hover {
+  transform: translateX(6px);
+  border-color: #ee9a1b;
+  background: #fffdfa;
+  box-shadow: 0 6px 20px rgba(238, 154, 27, 0.18), 0 2px 6px rgba(140, 69, 27, 0.04);
+}
+
+.doctor-milestone-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: #fff5eb;
+  border: 1.5px solid #ee9a1b;
+  color: #8c451b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(238, 154, 27, 0.2);
+}
+
+.doctor-milestone-card:hover .doctor-milestone-icon {
+  background: #ee9a1b;
+  color: #ffffff;
+  transform: scale(1.08);
+  box-shadow: 0 4px 14px rgba(238, 154, 27, 0.4);
+}
+
+.doctor-milestone-text {
+  font-size: 0.94rem;
+  color: #3f2a1d;
+  line-height: 1.55;
+  flex: 1;
+}
+
+.doctor-milestone-text strong {
+  color: #2a170e;
+  font-weight: 700;
 }
 
 .doctor-content-col h3 {
