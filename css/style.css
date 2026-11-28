@@ -3941,14 +3941,14 @@ textarea.form-control {
   position: relative;
   overflow: hidden;
   width: 100%;
-  background-color: #fff5eb;
-  min-height: 560px;
+  background-color: #ffffff;
+  min-height: 600px;
 }
 
 .kridha-slider-track {
   position: relative;
   width: 100%;
-  min-height: 560px;
+  min-height: 600px;
 }
 
 .kridha-hero-slide {
@@ -3956,7 +3956,7 @@ textarea.form-control {
   inset: 0;
   width: 100%;
   height: 100%;
-  min-height: 560px;
+  min-height: 600px;
   opacity: 0;
   visibility: hidden;
   transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.8s;
@@ -3972,24 +3972,26 @@ textarea.form-control {
   z-index: 2;
 }
 
+/* Supports any full horizontal background image in ultra-high quality */
 .kridha-hero-bg {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: right top;
+  object-position: center right;
   z-index: 1;
+  filter: contrast(1.02) brightness(1.01);
 }
 
 .kridha-hero-overlay {
   position: absolute;
   inset: 0;
   background: linear-gradient(90deg,
-      rgba(255, 255, 255, 0.97) 0%,
-      rgba(255, 255, 255, 0.90) 45%,
-      rgba(234, 244, 252, 0.35) 75%,
-      rgba(234, 244, 252, 0.05) 100%);
+      rgba(255, 255, 255, 0.75) 0%,
+      rgba(255, 255, 255, 0.45) 45%,
+      rgba(255, 255, 255, 0.12) 75%,
+      rgba(255, 255, 255, 0) 100%);
   z-index: 2;
   pointer-events: none;
 }
@@ -4000,12 +4002,22 @@ textarea.form-control {
   width: 100%;
   max-width: 1360px;
   margin: 0 auto;
-  padding: 60px 32px;
+  padding: 50px 32px;
 }
 
+/* Frosted glass content card with golden boundary so any background image shows in full resolution */
 .kridha-hero-content {
-  max-width: 640px;
+  max-width: 660px;
   text-align: left;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding: 38px 42px;
+  border-radius: 22px;
+  border: 2px solid #ee9a1b;
+  box-shadow: 0 16px 45px rgba(140, 69, 27, 0.14), 0 0 26px rgba(238, 154, 27, 0.2);
+  position: relative;
+  z-index: 5;
 }
 
 .kridha-hero-slide.active .kridha-hero-badge {
@@ -4044,63 +4056,86 @@ textarea.form-control {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(238, 154, 27, 0.12);
-  border: 1px solid rgba(238, 154, 27, 0.35);
-  padding: 6px 16px;
+  background: linear-gradient(135deg, #fffcf8 0%, #fff4e8 100%);
+  border: 1.5px solid #ee9a1b;
+  box-shadow: 0 4px 14px rgba(238, 154, 27, 0.25);
+  padding: 7px 18px;
   border-radius: 9999px;
-  color: #ee9a1b;
+  color: #8c451b;
   font-family: var(--font-body);
-  font-size: 0.8rem;
-  font-weight: 700;
+  font-size: 0.82rem;
+  font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  margin-bottom: 14px;
+  letter-spacing: 0.08em;
+  margin-bottom: 16px;
 }
 
 .kridha-badge-dot {
-  width: 7px;
-  height: 7px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #8c451b 0%, #a85422 100%);
+  background: #ee9a1b;
   display: inline-block;
-  box-shadow: 0 0 8px rgba(238, 154, 27, 0.7);
+  box-shadow: 0 0 10px rgba(238, 154, 27, 0.9);
+}
+
+.hero-title-accent {
+  color: #ee9a1b;
+  background: linear-gradient(135deg, #ee9a1b 0%, #cf7b0e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  font-weight: 800;
+  text-shadow: 0 4px 18px rgba(238, 154, 27, 0.25);
 }
 
 .kridha-hero-title {
   font-family: var(--font-heading);
-  font-size: clamp(2.2rem, 4.2vw, 3.5rem);
+  font-size: clamp(2.3rem, 4.2vw, 3.7rem);
   font-weight: 800;
   line-height: 1.15;
   color: #8c451b;
-  margin: 0 0 14px 0;
-  letter-spacing: -0.02em;
+  margin: 0 0 16px 0;
+  letter-spacing: -0.025em;
 }
 
 .kridha-hero-trust-tag {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   background: #ffffff;
-  border: 1px solid #cbd5e1;
-  box-shadow: 0 4px 12px rgba(16, 52, 92, 0.06);
-  padding: 6px 14px;
+  border: 1.5px solid #ee9a1b;
+  box-shadow: 0 4px 16px rgba(238, 154, 27, 0.18), 0 2px 6px rgba(140, 69, 27, 0.04);
+  padding: 8px 18px;
   border-radius: 30px;
-  font-size: 0.85rem;
-  color: #334155;
-  margin-bottom: 16px;
+  font-size: 0.92rem;
+  color: #2a170e;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.kridha-hero-trust-tag:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 22px rgba(238, 154, 27, 0.3);
 }
 
 .kridha-hero-trust-tag strong {
-  color: #0f172a;
+  color: #8c451b;
+  font-weight: 800;
 }
 
 .kridha-hero-desc {
   font-family: var(--font-body);
-  font-size: clamp(0.98rem, 1.25vw, 1.14rem);
-  line-height: 1.65;
-  color: #334155;
+  font-size: clamp(1rem, 1.25vw, 1.15rem);
+  line-height: 1.7;
+  color: #3d2c22;
   margin: 0 0 26px 0;
-  max-width: 560px;
+  max-width: 580px;
+}
+
+.kridha-hero-desc strong {
+  color: #2a170e;
+  font-weight: 700;
 }
 
 .kridha-hero-actions {
@@ -4110,20 +4145,30 @@ textarea.form-control {
   gap: 14px;
 }
 
+.kridha-hero-actions .kridha-btn-appointment {
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 0.96rem;
+  font-weight: 700;
+  border: 1.5px solid rgba(238, 154, 27, 0.5);
+  box-shadow: 0 6px 20px rgba(140, 69, 27, 0.35);
+}
+
 .kridha-btn-call {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.95);
   border: 2px solid #8c451b;
   color: #8c451b !important;
   font-family: var(--font-body);
-  font-size: 0.92rem;
+  font-size: 0.96rem;
   font-weight: 700;
-  padding: 10px 22px;
-  border-radius: 8px;
+  padding: 12px 26px;
+  border-radius: 10px;
   text-decoration: none;
   backdrop-filter: blur(6px);
+  box-shadow: 0 4px 14px rgba(140, 69, 27, 0.12);
   transition: all 0.25s ease;
   white-space: nowrap;
 }
@@ -4132,7 +4177,7 @@ textarea.form-control {
   background: #8c451b;
   color: #ffffff !important;
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(18, 104, 181, 0.3);
+  box-shadow: 0 8px 24px rgba(140, 69, 27, 0.3);
 }
 
 /* Slider Controls */
@@ -4222,7 +4267,13 @@ textarea.form-control {
   }
 
   .kridha-hero-container {
-    padding: 40px 20px;
+    padding: 30px 16px;
+  }
+
+  .kridha-hero-content {
+    padding: 26px 20px;
+    border-radius: 18px;
+    max-width: 100%;
   }
 }
 
