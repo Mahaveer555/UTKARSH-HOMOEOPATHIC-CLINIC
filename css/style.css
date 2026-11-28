@@ -4275,8 +4275,8 @@ textarea.form-control {
   position: relative;
   border-radius: 18px;
   overflow: hidden;
-  box-shadow: 0 12px 35px rgba(16, 52, 92, 0.12);
-  border: 1px solid #f0e2d5;
+  box-shadow: 0 12px 35px rgba(238, 154, 27, 0.18);
+  border: 2.5px solid #ee9a1b;
 }
 
 .kridha-about-image-card img {
@@ -4358,8 +4358,8 @@ textarea.form-control {
   padding: 32px 18px 24px;
   background: #ffffff;
   border-radius: 20px;
-  border: 1.5px solid #f3e6d8;
-  box-shadow: 0 4px 20px rgba(140, 69, 27, 0.05);
+  border: 2.5px solid #ee9a1b;
+  box-shadow: 0 6px 22px rgba(238, 154, 27, 0.12), 0 2px 8px rgba(140, 69, 27, 0.04);
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
   position: relative;
   overflow: hidden;
@@ -4373,7 +4373,7 @@ textarea.form-control {
   left: 0;
   right: 0;
   height: 4px;
-  background: linear-gradient(90deg, #ee9a1b, #8c451b);
+  background: linear-gradient(90deg, #ee9a1b, #f5ab38);
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -4381,7 +4381,7 @@ textarea.form-control {
 .kridha-spec-col:hover {
   transform: translateY(-10px);
   border-color: #ee9a1b;
-  box-shadow: 0 20px 42px rgba(140, 69, 27, 0.16), 0 0 26px rgba(238, 154, 27, 0.22);
+  box-shadow: 0 20px 42px rgba(140, 69, 27, 0.16), 0 0 28px rgba(238, 154, 27, 0.35);
 }
 
 .kridha-spec-col:hover::before {
@@ -4454,7 +4454,7 @@ textarea.form-control {
 }
 
 .kridha-spec-col:hover .kridha-spec-img-wrap {
-  border-color: #8c451b;
+  border-color: #ee9a1b;
   transform: scale(1.08) rotate(1.5deg);
   box-shadow: 0 0 0 6px rgba(238, 154, 27, 0.35), 0 16px 36px rgba(140, 69, 27, 0.3);
 }
@@ -4513,7 +4513,7 @@ textarea.form-control {
   padding: 6px 14px;
   background: #fff5eb;
   border-radius: 20px;
-  border: 1px solid rgba(238, 154, 27, 0.3);
+  border: 1.5px solid #ee9a1b;
   transition: all 0.3s ease;
   margin-top: auto;
 }
@@ -4524,10 +4524,10 @@ textarea.form-control {
 }
 
 .kridha-spec-col:hover .kridha-spec-action {
-  background: #8c451b;
+  background: #ee9a1b;
   color: #ffffff;
-  border-color: #8c451b;
-  box-shadow: 0 4px 12px rgba(140, 69, 27, 0.25);
+  border-color: #ee9a1b;
+  box-shadow: 0 4px 12px rgba(238, 154, 27, 0.35);
 }
 
 .kridha-spec-col:hover .kridha-spec-action i {
@@ -4545,19 +4545,19 @@ textarea.form-control {
 
 .kridha-service-card {
   background: #ffffff;
-  border: 1px solid #f0e2d5;
+  border: 2px solid #ee9a1b;
   border-radius: 14px;
   padding: 28px 24px;
   display: flex;
   flex-direction: column;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-  box-shadow: 0 2px 10px rgba(16, 52, 92, 0.04);
+  box-shadow: 0 4px 18px rgba(238, 154, 27, 0.08);
 }
 
 .kridha-service-card:hover {
   transform: translateY(-5px);
-  border-color: #8c451b;
-  box-shadow: 0 14px 32px rgba(140, 69, 27, 0.15);
+  border-color: #ee9a1b;
+  box-shadow: 0 14px 32px rgba(238, 154, 27, 0.22);
 }
 
 .kridha-card-img-wrap {
@@ -4587,7 +4587,7 @@ textarea.form-control {
 }
 
 .kridha-service-card:hover .kridha-card-img-wrap {
-  border-color: #8c451b;
+  border-color: #ee9a1b;
   transform: translateY(-3px) scale(1.08);
   box-shadow: 0 10px 24px rgba(238, 154, 27, 0.35);
 }
@@ -4657,17 +4657,17 @@ textarea.form-control {
 
 .kridha-facility-card {
   background: #ffffff;
-  border: 1px solid #f0e2d5;
+  border: 2px solid #ee9a1b;
   border-radius: 14px;
   padding: 30px 26px;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-  box-shadow: 0 2px 10px rgba(16, 52, 92, 0.04);
+  box-shadow: 0 4px 18px rgba(238, 154, 27, 0.08);
 }
 
 .kridha-facility-card:hover {
   transform: translateY(-5px);
   border-color: #ee9a1b;
-  box-shadow: 0 12px 30px rgba(16, 52, 92, 0.1);
+  box-shadow: 0 12px 30px rgba(238, 154, 27, 0.22);
 }
 
 .kridha-facility-icon-circle {
