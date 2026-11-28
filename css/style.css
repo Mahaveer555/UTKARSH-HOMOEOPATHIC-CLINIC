@@ -3509,11 +3509,16 @@ textarea.form-control {
 }
 
 .kridha-brand-logo img {
-  height: 48px;
-  max-height: 50px;
+  height: 68px;
+  max-height: 72px;
   width: auto;
   object-fit: contain;
   display: block;
+  transition: transform 0.25s ease;
+}
+
+.kridha-brand-logo:hover img {
+  transform: scale(1.03);
 }
 
 .kridha-nav-menu {
@@ -3659,7 +3664,8 @@ textarea.form-control {
   }
 
   .kridha-brand-logo img {
-    height: 46px;
+    height: 58px;
+    max-height: 62px;
   }
 
   .kridha-btn-appointment {
@@ -4758,7 +4764,8 @@ textarea.form-control {
 }
 
 .kridha-footer-logo-img {
-  height: 56px;
+  height: 68px;
+  max-height: 72px;
   width: auto;
   margin-bottom: 16px;
 }
