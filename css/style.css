@@ -4358,8 +4358,8 @@ textarea.form-control {
   padding: 32px 18px 24px;
   background: #ffffff;
   border-radius: 20px;
-  border: 1.5px solid #f3e6d8;
-  box-shadow: 0 4px 20px rgba(140, 69, 27, 0.05);
+  border: 2.5px solid #ee9a1b;
+  box-shadow: 0 6px 22px rgba(238, 154, 27, 0.12), 0 2px 8px rgba(140, 69, 27, 0.04);
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
   position: relative;
   overflow: hidden;
@@ -4380,8 +4380,8 @@ textarea.form-control {
 
 .kridha-spec-col:hover {
   transform: translateY(-10px);
-  border-color: #ee9a1b;
-  box-shadow: 0 20px 42px rgba(140, 69, 27, 0.16), 0 0 26px rgba(238, 154, 27, 0.22);
+  border-color: #8c451b;
+  box-shadow: 0 20px 42px rgba(140, 69, 27, 0.2), 0 0 28px rgba(238, 154, 27, 0.35);
 }
 
 .kridha-spec-col:hover::before {
