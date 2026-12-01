@@ -97,7 +97,7 @@ html {
   scroll-behavior: smooth;
   font-size: 16px;
   text-size-adjust: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -108,7 +108,7 @@ body {
   background-color: var(--body-bg);
   color: var(--text-primary);
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip;
   position: relative;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -5393,5 +5393,830 @@ textarea.form-control {
 
   .kridha-stats-grid {
     grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ==========================================================================
+   ANIMATED ABOUT SECTION & PAGE (REFERENCE VIDEO DESIGN SYSTEM)
+   Terracotta Brown (#7a3811 / #8c451b) + Amber Gold (#ee9a1b) + White (#ffffff)
+   ========================================================================== */
+
+/* 1. Top Split Showcase Banner on about.html */
+.about-top-hero-wrap {
+  padding: 28px 0 46px;
+  background: #ffffff;
+}
+
+.about-top-hero-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.15fr;
+  gap: 22px;
+  align-items: stretch;
+}
+
+.about-top-brown-card {
+  background: linear-gradient(145deg, #6b3010 0%, #8c451b 100%);
+  color: #ffffff;
+  border-radius: 26px;
+  padding: 46px 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 20px 48px rgba(92, 42, 14, 0.2);
+  border: 2px solid rgba(238, 154, 27, 0.45);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-top-brown-card::before {
+  content: '';
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(238, 154, 27, 0.22) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.about-top-brown-card h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.85rem, 2.8vw, 2.55rem);
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.2;
+  margin-bottom: 18px;
+  letter-spacing: -0.02em;
+}
+
+.about-top-brown-card p {
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: rgba(255, 248, 240, 0.92);
+  margin-bottom: 28px;
+}
+
+.about-gold-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #ee9a1b 0%, #f7b03b 100%);
+  color: #ffffff !important;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 14px 30px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  width: fit-content;
+  box-shadow: 0 8px 24px rgba(238, 154, 27, 0.4);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  text-decoration: none;
+}
+
+.about-gold-pill-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(238, 154, 27, 0.55);
+}
+
+.about-top-gallery-col {
+  display: grid;
+  grid-template-rows: 1.35fr 0.95fr;
+  gap: 16px;
+}
+
+.about-gallery-main-frame {
+  border-radius: 26px;
+  overflow: hidden;
+  border: 2px solid #ee9a1b;
+  box-shadow: 0 16px 40px rgba(140, 69, 27, 0.14);
+  position: relative;
+}
+
+.about-gallery-main-frame img {
+  width: 100%;
+  height: 100%;
+  min-height: 250px;
+  max-height: 290px;
+  object-fit: cover;
+  object-position: center 22%;
+  transition: transform 0.6s ease;
+}
+
+.about-gallery-main-frame:hover img {
+  transform: scale(1.04);
+}
+
+.about-gallery-sub-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.about-gallery-sub-card {
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1.5px solid rgba(238, 154, 27, 0.65);
+  box-shadow: 0 8px 20px rgba(140, 69, 27, 0.08);
+  height: 145px;
+}
+
+.about-gallery-sub-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 0.5s ease;
+}
+
+.about-gallery-sub-card:hover img {
+  transform: scale(1.06);
+}
+
+/* 2. Sticky Amber Gold "Who We Are" Animated Section */
+.about-lf-gold-section {
+  padding: 20px 0 40px;
+}
+
+.about-lf-gold-container {
+  background: linear-gradient(155deg, #eea21f 0%, #e69110 55%, #de860a 100%);
+  border-radius: 32px;
+  padding: 72px 54px;
+  box-shadow: 0 24px 60px rgba(238, 154, 27, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  position: relative;
+}
+
+.about-lf-split-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 54px;
+  align-items: start;
+}
+
+.about-lf-sticky-col {
+  position: sticky;
+  top: 120px;
+  padding-top: 12px;
+}
+
+.about-lf-star-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  color: #7a3811;
+  font-size: 0.86rem;
+  font-weight: 700;
+  padding: 8px 18px;
+  border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(92, 42, 14, 0.14);
+  margin-bottom: 24px;
+}
+
+.about-lf-star-pill i {
+  color: #ee9a1b;
+  font-size: 0.95rem;
+}
+
+.about-lf-sticky-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.2rem, 3.4vw, 3rem);
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.15;
+  margin-bottom: 20px;
+  text-shadow: 0 2px 10px rgba(107, 48, 16, 0.15);
+}
+
+.about-lf-sticky-desc {
+  font-size: 1.02rem;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.96);
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+.about-lf-brown-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #7a3811 0%, #5c280a 100%);
+  color: #ffffff !important;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.96rem;
+  padding: 14px 32px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 10px 26px rgba(92, 42, 14, 0.32);
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.about-lf-brown-btn:hover {
+  transform: translateY(-3px) scale(1.03);
+  background: linear-gradient(135deg, #5c280a 0%, #3d1805 100%);
+  box-shadow: 0 14px 32px rgba(61, 24, 5, 0.42);
+}
+
+.about-lf-cards-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.about-lf-card {
+  background: #ffffff;
+  border-radius: 26px;
+  padding: 32px 34px;
+  box-shadow: 0 18px 42px rgba(107, 48, 16, 0.16);
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  overflow: hidden;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+  opacity: 0;
+  transform: translateY(36px) scale(0.98);
+}
+
+.about-lf-card.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.about-lf-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 52px rgba(107, 48, 16, 0.24);
+}
+
+.about-lf-card-featured {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 20px;
+  padding: 28px 28px 0 34px;
+}
+
+.about-lf-big-num {
+  font-family: var(--font-heading);
+  font-size: clamp(2.8rem, 4vw, 3.6rem);
+  font-weight: 800;
+  color: #2a170e;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.about-lf-card-sub {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #4a3427;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.about-lf-card-mini-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #fff5eb;
+  color: #8c451b;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(238, 154, 27, 0.4);
+  margin-bottom: 24px;
+}
+
+.about-lf-doctor-cutout {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  height: 100%;
+}
+
+.about-lf-doctor-cutout img {
+  width: 100%;
+  max-width: 260px;
+  height: 270px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 18px 18px 0 0;
+  box-shadow: -6px -4px 24px rgba(140, 69, 27, 0.12);
+}
+
+.about-lf-card-split {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.about-lf-card-title {
+  font-family: var(--font-heading);
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #7a3811;
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+
+.about-lf-card-text {
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.about-lf-card-visual {
+  border-radius: 18px;
+  background: linear-gradient(135deg, #fffaf2 0%, #fff2df 100%);
+  border: 1.5px solid rgba(238, 154, 27, 0.45);
+  height: 168px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  text-align: center;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.35s ease;
+}
+
+.about-lf-card:hover .about-lf-card-visual {
+  transform: scale(1.03);
+}
+
+.about-lf-card-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about-lf-visual-badge {
+  width: 66px;
+  height: 66px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #8c451b 0%, #ee9a1b 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.7rem;
+  margin-bottom: 10px;
+  box-shadow: 0 10px 24px rgba(238, 154, 27, 0.35);
+}
+
+.about-lf-visual-label {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #7a3811;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+/* 3. Clean "Our Vision" Editorial Split Row */
+.about-vision-row-section {
+  padding: 64px 0 44px;
+  background: #ffffff;
+}
+
+.about-vision-row-grid {
+  display: grid;
+  grid-template-columns: 0.45fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 36px 42px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #fffdf9 0%, #fff7ec 100%);
+  border: 1.5px solid rgba(238, 154, 27, 0.45);
+  box-shadow: 0 12px 34px rgba(140, 69, 27, 0.07);
+}
+
+.about-vision-row-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.9rem, 2.8vw, 2.45rem);
+  font-weight: 800;
+  color: #7a3811;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.about-vision-row-title i {
+  color: #ee9a1b;
+  font-size: 1.75rem;
+}
+
+.about-vision-row-text {
+  font-size: 1.06rem;
+  line-height: 1.75;
+  color: #374151;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* 4. Interactive Milestone Story Slider with Watermark Text */
+.about-timeline-section {
+  padding: 72px 0;
+  background: #ffffff;
+  overflow: hidden;
+  position: relative;
+}
+
+.about-timeline-header {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.about-timeline-stage {
+  position: relative;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.about-timeline-watermark {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 4%;
+  font-family: var(--font-heading);
+  font-size: clamp(3.6rem, 8.5vw, 7.2rem);
+  font-weight: 800;
+  color: rgba(140, 69, 27, 0.08);
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  user-select: none;
+  pointer-events: none;
+  text-align: right;
+  transition: opacity 0.4s ease, transform 0.5s ease;
+}
+
+.about-timeline-card-track {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 620px;
+}
+
+.about-timeline-card {
+  display: none;
+  background: linear-gradient(145deg, #743310 0%, #92481d 100%);
+  color: #ffffff;
+  border-radius: 26px;
+  padding: 40px 42px;
+  box-shadow: 0 22px 50px rgba(92, 42, 14, 0.25), 0 0 24px rgba(238, 154, 27, 0.2);
+  border: 2px solid rgba(238, 154, 27, 0.55);
+  position: relative;
+}
+
+.about-timeline-card.active {
+  display: block;
+  animation: timelineSlideIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes timelineSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.about-timeline-plus-btn {
+  position: absolute;
+  top: 26px;
+  right: 26px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #7a3811;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.about-timeline-plus-btn:hover {
+  transform: rotate(90deg) scale(1.08);
+  background: #ee9a1b;
+  color: #ffffff;
+}
+
+.about-timeline-year-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #ffd176;
+  background: rgba(238, 154, 27, 0.16);
+  border: 1px solid rgba(238, 154, 27, 0.45);
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.about-timeline-card h3 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+  font-weight: 800;
+  color: #ffc55c;
+  line-height: 1.3;
+  margin-bottom: 16px;
+  padding-right: 48px;
+}
+
+.about-timeline-card p {
+  font-size: 1rem;
+  line-height: 1.72;
+  color: rgba(255, 250, 244, 0.94);
+  margin: 0;
+}
+
+.about-timeline-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 28px;
+  position: relative;
+  z-index: 3;
+}
+
+.about-timeline-arrow {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid #ee9a1b;
+  color: #7a3811;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1rem;
+  box-shadow: 0 4px 14px rgba(140, 69, 27, 0.12);
+  transition: all 0.25s ease;
+}
+
+.about-timeline-arrow:hover {
+  background: #8c451b;
+  color: #ffffff;
+  transform: scale(1.08);
+}
+
+.about-timeline-dots {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 8px;
+}
+
+.about-timeline-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: rgba(140, 69, 27, 0.25);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+.about-timeline-dot.active {
+  width: 26px;
+  border-radius: 8px;
+  background: #ee9a1b;
+}
+
+/* 5. "Our Values & Mission" 3-Column Animated Cards */
+.about-values-section {
+  padding: 72px 0;
+  background: linear-gradient(180deg, #fcf9f5 0%, #ffffff 100%);
+}
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  margin-top: 38px;
+}
+
+.about-value-card {
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 32px 28px;
+  border: 1.5px solid rgba(238, 154, 27, 0.55);
+  box-shadow: 0 10px 30px rgba(140, 69, 27, 0.06);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  opacity: 0;
+  transform: translateY(28px);
+}
+
+.about-value-card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about-value-card:hover {
+  transform: translateY(-8px);
+  border-color: #ee9a1b;
+  box-shadow: 0 20px 44px rgba(140, 69, 27, 0.14), 0 0 24px rgba(238, 154, 27, 0.2);
+}
+
+.about-value-icon-frame {
+  width: 68px;
+  height: 68px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fff5eb 0%, #ffe6c4 100%);
+  border: 1.5px solid #ee9a1b;
+  color: #8c451b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  box-shadow: 0 6px 16px rgba(238, 154, 27, 0.22);
+  transition: all 0.3s ease;
+}
+
+.about-value-card:hover .about-value-icon-frame {
+  background: linear-gradient(135deg, #8c451b 0%, #ee9a1b 100%);
+  color: #ffffff;
+  transform: scale(1.06);
+}
+
+.about-value-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: #2a170e;
+  margin: 0;
+}
+
+.about-value-card p {
+  font-size: 0.94rem;
+  line-height: 1.68;
+  color: #4b5563;
+  margin: 0;
+}
+
+/* 6. "The Visionary Behind Utkarsh Clinic" Editorial Profile */
+.about-visionary-section {
+  padding: 76px 0;
+  background: #ffffff;
+}
+
+.about-visionary-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 54px;
+  align-items: center;
+}
+
+.about-visionary-photo-wrap {
+  background: linear-gradient(145deg, #fff7eb 0%, #f5ebdf 100%);
+  border-radius: 28px;
+  padding: 20px 20px 0;
+  border: 2px solid #ee9a1b;
+  box-shadow: 0 18px 46px rgba(140, 69, 27, 0.12), 0 0 28px rgba(238, 154, 27, 0.16);
+  overflow: hidden;
+  text-align: center;
+}
+
+.about-visionary-photo-wrap img {
+  width: 100%;
+  max-height: 490px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 20px 20px 0 0;
+  margin: 0 auto;
+}
+
+.about-visionary-content h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.9rem, 2.8vw, 2.5rem);
+  font-weight: 800;
+  color: #2a170e;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.about-visionary-content h2 span {
+  color: #8c451b;
+}
+
+.about-visionary-content p {
+  font-size: 0.98rem;
+  line-height: 1.78;
+  color: #374151;
+  margin-bottom: 18px;
+}
+
+.about-visionary-sig {
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1.5px solid rgba(238, 154, 27, 0.35);
+}
+
+.about-visionary-sig strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: #7a3811;
+}
+
+.about-visionary-sig span {
+  font-size: 0.88rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+/* Responsive adjustments for new About sections */
+@media (max-width: 1024px) {
+  .about-top-hero-grid,
+  .about-lf-split-grid,
+  .about-vision-row-grid,
+  .about-visionary-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .about-lf-sticky-col {
+    position: static;
+  }
+
+  .about-lf-gold-container {
+    padding: 46px 28px;
+  }
+
+  .about-values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-top-brown-card {
+    padding: 32px 24px;
+  }
+
+  .about-gallery-sub-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-gallery-sub-row .about-gallery-sub-card:last-child {
+    display: none;
+  }
+
+  .about-lf-gold-container {
+    padding: 36px 20px;
+    border-radius: 22px;
+  }
+
+  .about-lf-card-featured,
+  .about-lf-card-split {
+    grid-template-columns: 1fr;
+    padding: 24px 20px;
+  }
+
+  .about-lf-doctor-cutout {
+    justify-content: center;
+  }
+
+  .about-lf-doctor-cutout img {
+    height: 220px;
+    border-radius: 16px;
+  }
+
+  .about-values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-timeline-card {
+    padding: 28px 22px;
+  }
+
+  .about-timeline-watermark {
+    font-size: 2.8rem;
   }
 }

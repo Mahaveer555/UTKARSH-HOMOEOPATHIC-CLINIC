@@ -15,6 +15,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeroSlider();
   initCounterAnimation();
   initCertificateLightbox();
+  initAboutSectionAnimations();
+  initAboutTimelineSlider();
 });
 
 /* ----------------------------------------------------
@@ -588,6 +590,82 @@ function initCertificateLightbox() {
   });
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && modal.classList.contains('active')) closeModal();
+  });
+}
+
+/* ----------------------------------------------------
+   12. Scroll Reveal for Animated About Cards & Values
+   ---------------------------------------------------- */
+function initAboutSectionAnimations() {
+  const revealEls = document.querySelectorAll('.about-lf-card, .about-value-card');
+  if (!revealEls.length) return;
+
+  if (!('IntersectionObserver' in window)) {
+    revealEls.forEach(el => el.classList.add('is-visible'));
+    return;
+  }
+
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach((entry, idx) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => {
+          entry.target.classList.add('is-visible');
+        }, idx * 80);
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  revealEls.forEach(el => observer.observe(el));
+}
+
+/* ----------------------------------------------------
+   13. Interactive Milestone Story Timeline Slider
+   ---------------------------------------------------- */
+function initAboutTimelineSlider() {
+  const stage = document.getElementById('aboutTimelineStage');
+  if (!stage) return;
+
+  const cards = stage.querySelectorAll('.about-timeline-card');
+  const watermarkEl = document.getElementById('aboutTimelineWatermark');
+  const prevBtn = document.getElementById('timelinePrevBtn');
+  const nextBtn = document.getElementById('timelineNextBtn');
+  const dots = document.querySelectorAll('.about-timeline-dot');
+  const plusBtns = stage.querySelectorAll('.about-timeline-plus-btn');
+
+  if (!cards.length) return;
+
+  let currentIndex = 0;
+  const total = cards.length;
+
+  function showMilestone(index) {
+    cards[currentIndex].classList.remove('active');
+    if (dots[currentIndex]) dots[currentIndex].classList.remove('active');
+
+    currentIndex = (index + total) % total;
+
+    const activeCard = cards[currentIndex];
+    activeCard.classList.add('active');
+    if (dots[currentIndex]) dots[currentIndex].classList.add('active');
+
+    if (watermarkEl) {
+      const wmText = activeCard.getAttribute('data-watermark') || '';
+      watermarkEl.style.opacity = '0';
+      watermarkEl.style.transform = 'translateX(20px)';
+      setTimeout(() => {
+        watermarkEl.textContent = wmText;
+        watermarkEl.style.opacity = '1';
+        watermarkEl.style.transform = 'translateX(0)';
+      }, 140);
+    }
+  }
+
+  if (nextBtn) nextBtn.addEventListener('click', () => showMilestone(currentIndex + 1));
+  if (prevBtn) prevBtn.addEventListener('click', () => showMilestone(currentIndex - 1));
+  plusBtns.forEach(btn => btn.addEventListener('click', () => showMilestone(currentIndex + 1)));
+
+  dots.forEach((dot, idx) => {
+    dot.addEventListener('click', () => showMilestone(idx));
   });
 }
 
