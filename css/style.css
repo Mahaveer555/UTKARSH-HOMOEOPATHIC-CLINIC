@@ -5970,20 +5970,23 @@ textarea.form-control {
   color: #ffffff;
   border-radius: 26px;
   padding: 40px 42px;
+  min-height: 295px;
   box-shadow: 0 22px 50px rgba(92, 42, 14, 0.25), 0 0 24px rgba(238, 154, 27, 0.2);
   border: 2px solid rgba(238, 154, 27, 0.55);
   position: relative;
 }
 
 .about-timeline-card.active {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   animation: timelineSlideIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 @keyframes timelineSlideIn {
   from {
     opacity: 0;
-    transform: translateX(30px);
+    transform: translateX(46px);
   }
 
   to {
@@ -6019,6 +6022,8 @@ textarea.form-control {
 
 .about-timeline-year-badge {
   display: inline-block;
+  align-self: flex-start;
+  width: fit-content;
   font-size: 0.78rem;
   font-weight: 800;
   text-transform: uppercase;

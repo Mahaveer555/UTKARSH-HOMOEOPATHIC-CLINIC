@@ -626,6 +626,7 @@ function initAboutTimelineSlider() {
   const stage = document.getElementById('aboutTimelineStage');
   if (!stage) return;
 
+  const section = stage.closest('.about-timeline-section');
   const cards = stage.querySelectorAll('.about-timeline-card');
   const watermarkEl = document.getElementById('aboutTimelineWatermark');
   const prevBtn = document.getElementById('timelinePrevBtn');
@@ -637,6 +638,7 @@ function initAboutTimelineSlider() {
 
   let currentIndex = 0;
   const total = cards.length;
+  let autoTimer = null;
 
   function showMilestone(index) {
     cards[currentIndex].classList.remove('active');
@@ -651,21 +653,60 @@ function initAboutTimelineSlider() {
     if (watermarkEl) {
       const wmText = activeCard.getAttribute('data-watermark') || '';
       watermarkEl.style.opacity = '0';
-      watermarkEl.style.transform = 'translateX(20px)';
+      watermarkEl.style.transform = 'translateX(24px)';
       setTimeout(() => {
         watermarkEl.textContent = wmText;
         watermarkEl.style.opacity = '1';
         watermarkEl.style.transform = 'translateX(0)';
-      }, 140);
+      }, 120);
     }
   }
 
-  if (nextBtn) nextBtn.addEventListener('click', () => showMilestone(currentIndex + 1));
-  if (prevBtn) prevBtn.addEventListener('click', () => showMilestone(currentIndex - 1));
-  plusBtns.forEach(btn => btn.addEventListener('click', () => showMilestone(currentIndex + 1)));
+  function startAutoSlide() {
+    stopAutoSlide();
+    autoTimer = setInterval(() => {
+      showMilestone(currentIndex + 1);
+    }, 1500);
+  }
+
+  function stopAutoSlide() {
+    if (autoTimer) {
+      clearInterval(autoTimer);
+      autoTimer = null;
+    }
+  }
+
+  if (nextBtn) {
+    nextBtn.addEventListener('click', () => {
+      showMilestone(currentIndex + 1);
+      startAutoSlide();
+    });
+  }
+  if (prevBtn) {
+    prevBtn.addEventListener('click', () => {
+      showMilestone(currentIndex - 1);
+      startAutoSlide();
+    });
+  }
+  plusBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      showMilestone(currentIndex + 1);
+      startAutoSlide();
+    });
+  });
 
   dots.forEach((dot, idx) => {
-    dot.addEventListener('click', () => showMilestone(idx));
+    dot.addEventListener('click', () => {
+      showMilestone(idx);
+      startAutoSlide();
+    });
   });
+
+  if (section) {
+    section.addEventListener('mouseenter', stopAutoSlide);
+    section.addEventListener('mouseleave', startAutoSlide);
+  }
+
+  startAutoSlide();
 }
 
