@@ -628,7 +628,6 @@ function initAboutTimelineSlider() {
 
   const section = stage.closest('.about-timeline-section');
   const cards = stage.querySelectorAll('.about-timeline-card');
-  const watermarkEl = document.getElementById('aboutTimelineWatermark');
   const prevBtn = document.getElementById('timelinePrevBtn');
   const nextBtn = document.getElementById('timelineNextBtn');
   const dots = document.querySelectorAll('.about-timeline-dot');
@@ -649,17 +648,6 @@ function initAboutTimelineSlider() {
     const activeCard = cards[currentIndex];
     activeCard.classList.add('active');
     if (dots[currentIndex]) dots[currentIndex].classList.add('active');
-
-    if (watermarkEl) {
-      const wmText = activeCard.getAttribute('data-watermark') || '';
-      watermarkEl.style.opacity = '0';
-      watermarkEl.style.transform = 'translateX(24px)';
-      setTimeout(() => {
-        watermarkEl.textContent = wmText;
-        watermarkEl.style.opacity = '1';
-        watermarkEl.style.transform = 'translateX(0)';
-      }, 120);
-    }
   }
 
   function startAutoSlide() {
