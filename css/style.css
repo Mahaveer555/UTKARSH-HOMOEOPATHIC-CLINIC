@@ -98,6 +98,9 @@ html {
   font-size: 16px;
   text-size-adjust: 100%;
   overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 body {
@@ -108,12 +111,14 @@ body {
   overflow-x: hidden;
   position: relative;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 img {
   max-width: 100%;
   height: auto;
   display: block;
+  image-rendering: -webkit-optimize-contrast;
 }
 
 a {
@@ -148,140 +153,28 @@ button {
   padding: 0 24px;
 }
 
-/* ==========================================================================
-   TOP PRIORITY CONTACT & TIMINGS BAR (THEME-MATCHING COMPACT & STICKY GLOW BAR)
-   "theme ke according lagao jo acha sa lge or jab bhi web ko scroll kre to ye whi header par chota sa dhike"
-   ========================================================================== */
+/* Clean Single Top Bar Definition Above */
 .top-announcement-glowbar {
   background: linear-gradient(90deg, #5c2a0e 0%, #8c451b 50%, #5c2a0e 100%);
   color: #ffffff;
-  height: 34px;
-  line-height: 34px;
+  height: 36px;
+  line-height: 36px;
   position: sticky;
   top: 0;
   z-index: 1002;
   overflow: hidden;
-  border-bottom: 1px solid rgba(238, 154, 27, 0.35);
-  box-shadow: 0 2px 10px rgba(92, 42, 14, 0.35);
-  font-size: 0.8125rem;
-  letter-spacing: 0.2px;
-  transition: all 0.3s ease;
-  display: flex;
-  align-items: center;
-}
-
-/* Continuous Subtle Medical Blue Shimmer Sweeping Across */
-.top-glow-shimmer {
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 45%;
-  height: 100%;
-  background: linear-gradient(90deg,
-      rgba(18, 104, 181, 0) 0%,
-      rgba(238, 154, 27, 0.4) 50%,
-      rgba(18, 104, 181, 0) 100%);
-  animation: barBlueShimmer 4s infinite linear;
-  pointer-events: none;
-}
-
-@keyframes barBlueShimmer {
-  0% {
-    left: -50%;
-  }
-
-  40% {
-    left: 130%;
-  }
-
-  100% {
-    left: 130%;
-  }
-}
-
-.top-glow-container {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 24px;
-  flex-wrap: nowrap;
-  max-width: 1400px;
-  width: 100%;
-  margin: 0 auto;
-  padding: 0 16px;
-}
-
-.top-glow-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
+  border-bottom: 1.5px solid rgba(238, 154, 27, 0.48);
+  box-shadow: 0 2px 12px rgba(92, 42, 14, 0.35);
+  font-size: 0.82rem;
   font-weight: 500;
-  color: #f5eedf;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
-  transition: all 0.2s ease;
-  white-space: nowrap;
-}
-
-.top-glow-item i {
-  color: var(--gold-primary);
-  font-size: 0.85rem;
-  filter: drop-shadow(0 0 5px rgba(213, 178, 99, 0.5));
-}
-
-.top-glow-link {
-  color: #f5eedf;
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  text-decoration: none;
-  transition: all 0.2s ease;
-}
-
-.top-glow-link:hover {
-  color: #ffd977;
-  text-shadow: 0 0 10px rgba(250, 232, 182, 0.8);
-}
-
-.top-glow-link:hover i {
-  color: #ffd977;
-}
-
-/* Clean Phone Item - No Pill/Bracket Border */
-.phone-highlight {
-  background: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
-  padding: 0 !important;
-  animation: none !important;
-}
-
-.live-pulse-indicator {
-  display: none !important;
-}
-
-/* ==========================================================================
-   TOP PRIORITY CONTACT & TIMINGS BAR (THEME-MATCHING COMPACT & STICKY GLOW BAR)
-   "theme ke according lagao jo acha sa lge or jab bhi web ko scroll kre to ye whi header par chota sa dhike"
-   ========================================================================== */
-.top-announcement-glowbar {
-  background: linear-gradient(90deg, #5c2a0e 0%, #8c451b 50%, #5c2a0e 100%);
-  color: #ffffff;
-  height: 34px;
-  line-height: 34px;
-  position: sticky;
-  top: 0;
-  z-index: 1002;
-  overflow: hidden;
-  border-bottom: 1px solid rgba(238, 154, 27, 0.35);
-  box-shadow: 0 2px 10px rgba(92, 42, 14, 0.35);
-  font-size: 0.8125rem;
-  letter-spacing: 0.2px;
+  letter-spacing: 0.25px;
   transition: all 0.3s ease;
   display: flex;
   align-items: center;
+  -webkit-font-smoothing: antialiased;
 }
 
-/* Continuous Subtle Medical Blue Shimmer Sweeping Across */
+/* Continuous Subtle Amber Gold Shimmer Sweeping Across */
 .top-glow-shimmer {
   position: absolute;
   top: 0;
@@ -289,10 +182,10 @@ button {
   width: 45%;
   height: 100%;
   background: linear-gradient(90deg,
-      rgba(18, 104, 181, 0) 0%,
-      rgba(238, 154, 27, 0.4) 50%,
-      rgba(18, 104, 181, 0) 100%);
-  animation: barBlueShimmer 4s infinite linear;
+      rgba(238, 154, 27, 0) 0%,
+      rgba(238, 154, 27, 0.42) 50%,
+      rgba(238, 154, 27, 0) 100%);
+  animation: barBlueShimmer 4.5s infinite linear;
   pointer-events: none;
 }
 
@@ -3654,16 +3547,20 @@ textarea.form-control {
    Matches Screenshots 1 - 7 (White + Blue + Red + Deep Navy)
    ========================================================================== */
 
-/* 1. Header & Navigation (Matches Image 5 & 7) */
+/* 1. Header & Navigation (HD Crisp Luxury Polish) */
 .kridha-site-header {
-  background-color: #ffffff;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   position: sticky;
   top: 0;
   z-index: 1000;
-  box-shadow: 0 2px 15px rgba(16, 52, 92, 0.08);
-  border-bottom: 1px solid #f0e2d5;
+  box-shadow: 0 4px 24px rgba(140, 69, 27, 0.08);
+  border-bottom: 2px solid rgba(238, 154, 27, 0.35);
   width: 100%;
   transition: all 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 .kridha-header-inner {
@@ -3935,20 +3832,24 @@ textarea.form-control {
 }
 
 /* ==========================================================================
-   HERO SLIDER (Replica of utkarshclinic.in Hero Slider)
+   HERO SLIDER (HD Luxury Champagne & Gold Healthcare Showcase)
    ========================================================================== */
 .kridha-hero-slider {
   position: relative;
   overflow: hidden;
   width: 100%;
-  background-color: #ffffff;
-  min-height: 600px;
+  background-color: #fffcf7;
+  min-height: 620px;
+  border-bottom: 2px solid rgba(238, 154, 27, 0.3);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 .kridha-slider-track {
   position: relative;
   width: 100%;
-  min-height: 600px;
+  min-height: 620px;
 }
 
 .kridha-hero-slide {
@@ -3956,10 +3857,10 @@ textarea.form-control {
   inset: 0;
   width: 100%;
   height: 100%;
-  min-height: 600px;
+  min-height: 620px;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.8s;
+  transition: opacity 0.85s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.85s;
   z-index: 1;
   display: flex;
   align-items: center;
@@ -3972,26 +3873,33 @@ textarea.form-control {
   z-index: 2;
 }
 
-/* Supports any full horizontal background image in ultra-high quality */
+/* Supports full horizontal HD background images with subtle cinematic breathing motion */
 .kridha-hero-bg {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center right;
+  object-position: center 22%;
   z-index: 1;
-  filter: contrast(1.02) brightness(1.01);
+  image-rendering: -webkit-optimize-contrast;
+  filter: contrast(1.04) saturate(1.06) brightness(1.01);
+  transform: scale(1);
+  transition: transform 8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.kridha-hero-slide.active .kridha-hero-bg {
+  transform: scale(1.03);
 }
 
 .kridha-hero-overlay {
   position: absolute;
   inset: 0;
   background: linear-gradient(90deg,
-      rgba(255, 255, 255, 0.75) 0%,
-      rgba(255, 255, 255, 0.45) 45%,
-      rgba(255, 255, 255, 0.12) 75%,
-      rgba(255, 255, 255, 0) 100%);
+      rgba(255, 252, 247, 0.84) 0%,
+      rgba(255, 250, 242, 0.5) 36%,
+      rgba(255, 252, 247, 0.08) 60%,
+      rgba(255, 252, 247, 0) 100%);
   z-index: 2;
   pointer-events: none;
 }
@@ -4002,22 +3910,38 @@ textarea.form-control {
   width: 100%;
   max-width: 1360px;
   margin: 0 auto;
-  padding: 50px 32px;
+  padding: 46px 32px;
 }
 
-/* Frosted glass content card with golden boundary so any background image shows in full resolution */
+/* Frosted champagne glassmorphism card with luminous gold rim & depth */
 .kridha-hero-content {
-  max-width: 660px;
+  max-width: 650px;
   text-align: left;
-  background: rgba(255, 255, 255, 0.88);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  padding: 38px 42px;
-  border-radius: 22px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.93) 0%, rgba(255, 249, 240, 0.86) 100%);
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  padding: 36px 40px 30px;
+  border-radius: 24px;
   border: 2px solid #ee9a1b;
-  box-shadow: 0 16px 45px rgba(140, 69, 27, 0.14), 0 0 26px rgba(238, 154, 27, 0.2);
+  box-shadow: 0 24px 60px rgba(92, 42, 14, 0.14),
+              0 0 38px rgba(238, 154, 27, 0.24),
+              inset 0 1px 0 rgba(255, 255, 255, 0.98);
   position: relative;
   z-index: 5;
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.kridha-hero-content::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 10%;
+  right: 10%;
+  height: 4px;
+  border-radius: 0 0 6px 6px;
+  background: linear-gradient(90deg, transparent 0%, #ee9a1b 30%, #ffd06b 50%, #8c451b 75%, transparent 100%);
+  opacity: 0.92;
 }
 
 .kridha-hero-slide.active .kridha-hero-badge {
@@ -4025,19 +3949,27 @@ textarea.form-control {
 }
 
 .kridha-hero-slide.active .kridha-hero-title {
-  animation: kridhaFadeUp 0.6s ease-out 0.25s both;
+  animation: kridhaFadeUp 0.6s ease-out 0.22s both;
 }
 
 .kridha-hero-slide.active .kridha-hero-trust-tag {
-  animation: kridhaFadeUp 0.6s ease-out 0.35s both;
+  animation: kridhaFadeUp 0.6s ease-out 0.32s both;
 }
 
 .kridha-hero-slide.active .kridha-hero-desc {
-  animation: kridhaFadeUp 0.6s ease-out 0.45s both;
+  animation: kridhaFadeUp 0.6s ease-out 0.42s both;
 }
 
 .kridha-hero-slide.active .kridha-hero-actions {
-  animation: kridhaFadeUp 0.6s ease-out 0.55s both;
+  animation: kridhaFadeUp 0.6s ease-out 0.52s both;
+}
+
+.kridha-hero-slide.active .hero-mini-metrics {
+  animation: kridhaFadeUp 0.6s ease-out 0.62s both;
+}
+
+.kridha-hero-slide.active .hero-floating-credential {
+  animation: kridhaFadeUp 0.7s ease-out 0.55s both;
 }
 
 @keyframes kridhaFadeUp {
@@ -4055,68 +3987,100 @@ textarea.form-control {
 .kridha-hero-badge {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  background: linear-gradient(135deg, #fffcf8 0%, #fff4e8 100%);
+  gap: 9px;
+  background: linear-gradient(135deg, #fffdf9 0%, #fff1dc 100%);
   border: 1.5px solid #ee9a1b;
-  box-shadow: 0 4px 14px rgba(238, 154, 27, 0.25);
+  box-shadow: 0 4px 16px rgba(238, 154, 27, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.9);
   padding: 7px 18px;
   border-radius: 9999px;
-  color: #8c451b;
+  color: #7c3b14;
   font-family: var(--font-body);
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  margin-bottom: 16px;
+  letter-spacing: 0.09em;
+  margin-bottom: 14px;
 }
 
 .kridha-badge-dot {
-  width: 8px;
-  height: 8px;
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
   background: #ee9a1b;
   display: inline-block;
-  box-shadow: 0 0 10px rgba(238, 154, 27, 0.9);
+  position: relative;
+  box-shadow: 0 0 12px rgba(238, 154, 27, 0.95);
+  animation: badgeBeacon 2.2s infinite;
+}
+
+@keyframes badgeBeacon {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(238, 154, 27, 0.65), 0 0 10px rgba(238, 154, 27, 0.9);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(238, 154, 27, 0), 0 0 14px rgba(238, 154, 27, 1);
+  }
 }
 
 .hero-title-accent {
   color: #ee9a1b;
-  background: linear-gradient(135deg, #ee9a1b 0%, #cf7b0e 100%);
+  background: linear-gradient(120deg, #b86209 0%, #ee9a1b 42%, #ffbe4f 62%, #d4790d 100%);
+  background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
   font-weight: 800;
-  text-shadow: 0 4px 18px rgba(238, 154, 27, 0.25);
+  filter: drop-shadow(0 2px 10px rgba(238, 154, 27, 0.2));
+  animation: goldTextShimmer 6s ease-in-out infinite;
+}
+
+@keyframes goldTextShimmer {
+  0%, 100% { background-position: 0% center; }
+  50% { background-position: 100% center; }
 }
 
 .kridha-hero-title {
   font-family: var(--font-heading);
-  font-size: clamp(2.3rem, 4.2vw, 3.7rem);
+  font-size: clamp(2.35rem, 4.1vw, 3.65rem);
   font-weight: 800;
-  line-height: 1.15;
-  color: #8c451b;
+  line-height: 1.12;
+  color: #7c3914;
   margin: 0 0 16px 0;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.028em;
 }
 
 .kridha-hero-trust-tag {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  background: #ffffff;
+  background: linear-gradient(135deg, #ffffff 0%, #fffaf2 100%);
   border: 1.5px solid #ee9a1b;
-  box-shadow: 0 4px 16px rgba(238, 154, 27, 0.18), 0 2px 6px rgba(140, 69, 27, 0.04);
-  padding: 8px 18px;
-  border-radius: 30px;
+  box-shadow: 0 6px 18px rgba(238, 154, 27, 0.2), 0 2px 6px rgba(140, 69, 27, 0.05);
+  padding: 7px 18px 7px 9px;
+  border-radius: 999px;
   font-size: 0.92rem;
   color: #2a170e;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   transition: all 0.3s ease;
+}
+
+.trust-icon-halo {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #fff3dc 0%, #ffe3b0 100%);
+  border: 1px solid rgba(238, 154, 27, 0.6);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #8c451b;
+  font-size: 0.85rem;
+  box-shadow: 0 2px 8px rgba(238, 154, 27, 0.28);
 }
 
 .kridha-hero-trust-tag:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 22px rgba(238, 154, 27, 0.3);
+  box-shadow: 0 8px 24px rgba(238, 154, 27, 0.32);
 }
 
 .kridha-hero-trust-tag strong {
@@ -4126,11 +4090,11 @@ textarea.form-control {
 
 .kridha-hero-desc {
   font-family: var(--font-body);
-  font-size: clamp(1rem, 1.25vw, 1.15rem);
-  line-height: 1.7;
-  color: #3d2c22;
-  margin: 0 0 26px 0;
-  max-width: 580px;
+  font-size: clamp(1rem, 1.22vw, 1.12rem);
+  line-height: 1.68;
+  color: #36251b;
+  margin: 0 0 24px 0;
+  max-width: 575px;
 }
 
 .kridha-hero-desc strong {
@@ -4146,26 +4110,45 @@ textarea.form-control {
 }
 
 .kridha-hero-actions .kridha-btn-appointment {
-  padding: 12px 28px;
-  border-radius: 10px;
-  font-size: 0.96rem;
+  position: relative;
+  overflow: hidden;
+  padding: 13px 28px;
+  border-radius: 12px;
+  font-size: 0.98rem;
   font-weight: 700;
-  border: 1.5px solid rgba(238, 154, 27, 0.5);
-  box-shadow: 0 6px 20px rgba(140, 69, 27, 0.35);
+  background: linear-gradient(135deg, #8c451b 0%, #b55b26 55%, #cf721a 100%);
+  border: 1.5px solid #ee9a1b;
+  box-shadow: 0 8px 24px rgba(140, 69, 27, 0.38), 0 0 18px rgba(238, 154, 27, 0.25);
+}
+
+.kridha-hero-actions .kridha-btn-appointment::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -75%;
+  width: 50%;
+  height: 200%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.38), transparent);
+  transform: skewX(-22deg);
+  transition: left 0.65s ease;
+}
+
+.kridha-hero-actions .kridha-btn-appointment:hover::after {
+  left: 135%;
 }
 
 .kridha-btn-call {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(255, 255, 255, 0.95);
+  background: rgba(255, 255, 255, 0.96);
   border: 2px solid #8c451b;
   color: #8c451b !important;
   font-family: var(--font-body);
-  font-size: 0.96rem;
+  font-size: 0.98rem;
   font-weight: 700;
   padding: 12px 26px;
-  border-radius: 10px;
+  border-radius: 12px;
   text-decoration: none;
   backdrop-filter: blur(6px);
   box-shadow: 0 4px 14px rgba(140, 69, 27, 0.12);
@@ -4175,9 +4158,99 @@ textarea.form-control {
 
 .kridha-btn-call:hover {
   background: #8c451b;
+  border-color: #ee9a1b;
   color: #ffffff !important;
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(140, 69, 27, 0.3);
+  box-shadow: 0 8px 24px rgba(140, 69, 27, 0.32), 0 0 16px rgba(238, 154, 27, 0.25);
+}
+
+/* Mini Metrics Strip Inside Hero Card */
+.hero-mini-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(238, 154, 27, 0.28);
+}
+
+.hero-metric-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: rgba(255, 245, 232, 0.85);
+  border: 1px solid rgba(238, 154, 27, 0.35);
+  font-size: 0.81rem;
+  font-weight: 600;
+  color: #5c2a0e;
+  box-shadow: 0 2px 6px rgba(140, 69, 27, 0.04);
+}
+
+.hero-metric-pill i {
+  color: #ee9a1b;
+  font-size: 0.86rem;
+}
+
+.hero-metric-pill strong {
+  color: #8c451b;
+  font-weight: 800;
+}
+
+/* Floating Credential Badge on Right of Hero (Desktop) */
+.hero-floating-credential {
+  position: absolute;
+  bottom: 28px;
+  right: 88px;
+  z-index: 6;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 248, 236, 0.9) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding: 10px 18px 10px 12px;
+  border-radius: 16px;
+  border: 1.5px solid #ee9a1b;
+  box-shadow: 0 12px 32px rgba(92, 42, 14, 0.18), 0 0 22px rgba(238, 154, 27, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.hero-floating-credential:hover {
+  transform: translateY(-3px);
+}
+
+.floating-cred-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #8c451b 0%, #ee9a1b 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  box-shadow: 0 4px 12px rgba(238, 154, 27, 0.35);
+}
+
+.floating-cred-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+
+.floating-cred-text strong {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #7c3914;
+}
+
+.floating-cred-text span {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #5c4638;
 }
 
 /* Slider Controls */
@@ -4186,19 +4259,19 @@ textarea.form-control {
   top: 50%;
   transform: translateY(-50%);
   z-index: 10;
-  width: 46px;
-  height: 46px;
+  width: 48px;
+  height: 48px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.7);
-  border: 1px solid rgba(255, 255, 255, 0.9);
-  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.86);
+  border: 1.5px solid rgba(238, 154, 27, 0.55);
+  backdrop-filter: blur(10px);
   color: #8c451b;
   font-size: 1.1rem;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  box-shadow: 0 4px 16px rgba(16, 52, 92, 0.12);
+  box-shadow: 0 8px 24px rgba(140, 69, 27, 0.14), 0 0 14px rgba(238, 154, 27, 0.18);
   transition: all 0.25s ease;
 }
 
@@ -4211,22 +4284,28 @@ textarea.form-control {
 }
 
 .kridha-slider-btn:hover {
-  background: #8c451b;
+  background: linear-gradient(135deg, #8c451b 0%, #ee9a1b 100%);
   color: #ffffff;
-  border-color: #8c451b;
+  border-color: #ee9a1b;
   transform: translateY(-50%) scale(1.08);
-  box-shadow: 0 8px 24px rgba(238, 154, 27, 0.35);
+  box-shadow: 0 10px 28px rgba(238, 154, 27, 0.45);
 }
 
 .kridha-slider-dots {
   position: absolute;
-  bottom: 24px;
+  bottom: 22px;
   left: 50%;
   transform: translateX(-50%);
   z-index: 10;
   display: flex;
   align-items: center;
   gap: 8px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(238, 154, 27, 0.45);
+  box-shadow: 0 6px 20px rgba(140, 69, 27, 0.14);
 }
 
 .kridha-dot {
@@ -4241,10 +4320,17 @@ textarea.form-control {
 }
 
 .kridha-dot.active {
-  width: 28px;
+  width: 30px;
   height: 10px;
   border-radius: 8px;
-  background: #ee9a1b;
+  background: linear-gradient(90deg, #8c451b, #ee9a1b);
+  box-shadow: 0 2px 8px rgba(238, 154, 27, 0.45);
+}
+
+@media (max-width: 992px) {
+  .hero-floating-credential {
+    display: none;
+  }
 }
 
 @media (max-width: 820px) {
@@ -4252,14 +4338,14 @@ textarea.form-control {
   .kridha-hero-slider,
   .kridha-slider-track,
   .kridha-hero-slide {
-    min-height: 520px;
+    min-height: 540px;
   }
 
   .kridha-hero-overlay {
     background: linear-gradient(180deg,
-        rgba(255, 255, 255, 0.97) 0%,
-        rgba(255, 255, 255, 0.93) 65%,
-        rgba(255, 255, 255, 0.75) 100%);
+        rgba(255, 252, 247, 0.94) 0%,
+        rgba(255, 250, 242, 0.88) 65%,
+        rgba(255, 252, 247, 0.72) 100%);
   }
 
   .kridha-slider-btn {
@@ -4267,13 +4353,22 @@ textarea.form-control {
   }
 
   .kridha-hero-container {
-    padding: 30px 16px;
+    padding: 30px 16px 56px;
   }
 
   .kridha-hero-content {
-    padding: 26px 20px;
+    padding: 26px 20px 22px;
     border-radius: 18px;
     max-width: 100%;
+  }
+
+  .hero-mini-metrics {
+    gap: 8px;
+  }
+
+  .hero-metric-pill {
+    font-size: 0.76rem;
+    padding: 5px 10px;
   }
 }
 
@@ -5193,8 +5288,8 @@ textarea.form-control {
 }
 
 .kridha-fab-btn {
-  width: 48px;
-  height: 48px;
+  width: 50px;
+  height: 50px;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -5202,14 +5297,15 @@ textarea.form-control {
   color: #ffffff;
   font-size: 1.25rem;
   text-decoration: none;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 6px 20px rgba(92, 42, 14, 0.28), 0 0 14px rgba(238, 154, 27, 0.28);
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-  border: none;
+  border: 2px solid rgba(255, 255, 255, 0.92);
   cursor: pointer;
 }
 
 .kridha-fab-btn:hover {
-  transform: scale(1.1);
+  transform: scale(1.12) translateY(-2px);
+  box-shadow: 0 10px 28px rgba(92, 42, 14, 0.36), 0 0 20px rgba(238, 154, 27, 0.45);
 }
 
 .kridha-fab-phone {
