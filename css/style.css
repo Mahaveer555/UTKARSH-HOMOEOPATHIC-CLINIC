@@ -42,8 +42,10 @@
   --cream-soft: #fcf9f5;
 
   /* Text & Neutral Shades */
-  --text-primary: #2a170e; /* Deep rich dark espresso */
-  --text-secondary: #6c564a; /* Warm medium slate brown */
+  --text-primary: #2a170e;
+  /* Deep rich dark espresso */
+  --text-secondary: #6c564a;
+  /* Warm medium slate brown */
   --text-muted: #9a8275;
   --text-light: #fff5eb;
   --text-white: #ffffff;
@@ -1339,7 +1341,8 @@ transition: all 0.25s ease;
    PAGE BANNER (INNER PAGES)
    ========================================================================== */
 .inner-page-banner {
-  linear-gradient(135deg, #5c2a0e 0%, #8c451b 100%), #5c2a0e;
+  linear-gradient(135deg, #5c2a0e 0%, #8c451b 100%),
+  #5c2a0e;
   color: #ffffff;
   padding: 50px 0 55px;
   text-align: center;
@@ -3924,8 +3927,8 @@ textarea.form-control {
   border-radius: 24px;
   border: 2px solid #ee9a1b;
   box-shadow: 0 24px 60px rgba(92, 42, 14, 0.14),
-              0 0 38px rgba(238, 154, 27, 0.24),
-              inset 0 1px 0 rgba(255, 255, 255, 0.98);
+    0 0 38px rgba(238, 154, 27, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.98);
   position: relative;
   z-index: 5;
   overflow: hidden;
@@ -4014,9 +4017,12 @@ textarea.form-control {
 }
 
 @keyframes badgeBeacon {
-  0%, 100% {
+
+  0%,
+  100% {
     box-shadow: 0 0 0 0 rgba(238, 154, 27, 0.65), 0 0 10px rgba(238, 154, 27, 0.9);
   }
+
   50% {
     box-shadow: 0 0 0 6px rgba(238, 154, 27, 0), 0 0 14px rgba(238, 154, 27, 1);
   }
@@ -4035,8 +4041,15 @@ textarea.form-control {
 }
 
 @keyframes goldTextShimmer {
-  0%, 100% { background-position: 0% center; }
-  50% { background-position: 100% center; }
+
+  0%,
+  100% {
+    background-position: 0% center;
+  }
+
+  50% {
+    background-position: 100% center;
+  }
 }
 
 .kridha-hero-title {
@@ -4688,8 +4701,13 @@ textarea.form-control {
 }
 
 @keyframes badgePulseSlow {
-  0% { box-shadow: 0 0 10px rgba(238, 154, 27, 0.2); }
-  100% { box-shadow: 0 0 22px rgba(238, 154, 27, 0.45); }
+  0% {
+    box-shadow: 0 0 10px rgba(238, 154, 27, 0.2);
+  }
+
+  100% {
+    box-shadow: 0 0 22px rgba(238, 154, 27, 0.45);
+  }
 }
 
 .kridha-title-glow-line {
@@ -4764,21 +4782,37 @@ textarea.form-control {
 }
 
 /* Sequential ripple delay across the 5 items */
-.kridha-spec-col:nth-child(1) .kridha-spec-img-wrap { animation-delay: 0s; }
-.kridha-spec-col:nth-child(2) .kridha-spec-img-wrap { animation-delay: 0.7s; }
-.kridha-spec-col:nth-child(3) .kridha-spec-img-wrap { animation-delay: 1.4s; }
-.kridha-spec-col:nth-child(4) .kridha-spec-img-wrap { animation-delay: 2.1s; }
-.kridha-spec-col:nth-child(5) .kridha-spec-img-wrap { animation-delay: 2.8s; }
+.kridha-spec-col:nth-child(1) .kridha-spec-img-wrap {
+  animation-delay: 0s;
+}
+
+.kridha-spec-col:nth-child(2) .kridha-spec-img-wrap {
+  animation-delay: 0.7s;
+}
+
+.kridha-spec-col:nth-child(3) .kridha-spec-img-wrap {
+  animation-delay: 1.4s;
+}
+
+.kridha-spec-col:nth-child(4) .kridha-spec-img-wrap {
+  animation-delay: 2.1s;
+}
+
+.kridha-spec-col:nth-child(5) .kridha-spec-img-wrap {
+  animation-delay: 2.8s;
+}
 
 @keyframes specGlowHalo {
   0% {
     box-shadow: 0 0 0 0 rgba(238, 154, 27, 0.4), 0 8px 20px rgba(140, 69, 27, 0.12);
     border-color: #ee9a1b;
   }
+
   50% {
     box-shadow: 0 0 0 10px rgba(238, 154, 27, 0.08), 0 12px 28px rgba(238, 154, 27, 0.32);
     border-color: #f5ab38;
   }
+
   100% {
     box-shadow: 0 0 0 0 rgba(238, 154, 27, 0.4), 0 8px 20px rgba(140, 69, 27, 0.12);
     border-color: #ee9a1b;
@@ -4793,12 +4827,10 @@ textarea.form-control {
   left: -60%;
   width: 40%;
   height: 200%;
-  background: linear-gradient(
-    to right,
-    rgba(255, 255, 255, 0) 0%,
-    rgba(255, 255, 255, 0.75) 50%,
-    rgba(255, 255, 255, 0) 100%
-  );
+  background: linear-gradient(to right,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.75) 50%,
+      rgba(255, 255, 255, 0) 100%);
   transform: rotate(30deg);
   opacity: 0;
   transition: all 0.65s ease;
@@ -5501,7 +5533,7 @@ textarea.form-control {
   min-height: 250px;
   max-height: 290px;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center 55%;
   transition: transform 0.6s ease;
 }
 
@@ -5888,6 +5920,7 @@ textarea.form-control {
     opacity: 0;
     transform: translateX(30px);
   }
+
   to {
     opacity: 1;
     transform: translateX(0);
@@ -6154,6 +6187,7 @@ textarea.form-control {
 
 /* Responsive adjustments for new About sections */
 @media (max-width: 1024px) {
+
   .about-top-hero-grid,
   .about-lf-split-grid,
   .about-vision-row-grid,
