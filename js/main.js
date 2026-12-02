@@ -27,6 +27,15 @@ function initStickyHeader() {
   const glowbar = document.querySelector('.top-announcement-glowbar');
   if (!header) return;
 
+  function syncStickyOffset() {
+    if (glowbar && header.classList.contains('kridha-site-header')) {
+      header.style.top = glowbar.offsetHeight + 'px';
+    }
+  }
+
+  syncStickyOffset();
+  window.addEventListener('resize', syncStickyOffset);
+
   window.addEventListener('scroll', () => {
     if (window.scrollY > 30) {
       header.classList.add('scrolled');
