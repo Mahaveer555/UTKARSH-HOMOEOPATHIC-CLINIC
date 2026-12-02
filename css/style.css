@@ -6371,3 +6371,219 @@ textarea.form-control {
     font-size: 2.8rem;
   }
 }
+
+/* ==========================================================================
+   KOTA PATIENT GOOGLE REVIEWS CONTINUOUS NEWS-STYLE SLIDER
+   ========================================================================== */
+.reviews-marquee-section {
+  padding: 84px 0;
+  background: linear-gradient(180deg, #fffaf3 0%, #ffffff 100%);
+  overflow: hidden;
+  position: relative;
+}
+
+.reviews-google-summary-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  border: 1.5px solid #ee9a1b;
+  padding: 8px 20px;
+  border-radius: 999px;
+  box-shadow: 0 6px 20px rgba(238, 154, 27, 0.18);
+  margin-bottom: 14px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #7a3811;
+}
+
+.reviews-google-summary-pill .g-stars {
+  color: #f59e0b;
+  letter-spacing: 1px;
+}
+
+.reviews-marquee-viewport {
+  width: 100%;
+  overflow: hidden;
+  padding: 18px 0 26px;
+  position: relative;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000000 4%, #000000 96%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000000 4%, #000000 96%, transparent 100%);
+}
+
+.reviews-marquee-track {
+  display: flex;
+  align-items: stretch;
+  gap: 24px;
+  width: max-content;
+  will-change: transform;
+  animation: reviewsTickerLoop 58s linear infinite;
+}
+
+.reviews-marquee-viewport:hover .reviews-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes reviewsTickerLoop {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.kota-review-card {
+  width: 380px;
+  flex-shrink: 0;
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 24px 24px 22px;
+  border: 1.5px solid #ee9a1b;
+  box-shadow: 0 12px 30px rgba(140, 69, 27, 0.08), 0 0 18px rgba(238, 154, 27, 0.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.kota-review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 40px rgba(140, 69, 27, 0.15), 0 0 24px rgba(238, 154, 27, 0.28);
+}
+
+.kota-review-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.kota-reviewer-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.kota-reviewer-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1rem;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(92, 42, 14, 0.18);
+  border: 2px solid #fff5eb;
+}
+
+.kota-reviewer-meta h4 {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 800;
+  color: #2a170e;
+  margin: 0 0 2px 0;
+  line-height: 1.25;
+}
+
+.kota-reviewer-loc {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #8c451b;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.kota-google-badge {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #fff8f0;
+  border: 1px solid rgba(238, 154, 27, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8c451b;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.kota-review-rating-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.kota-review-stars {
+  color: #f59e0b;
+  font-size: 0.92rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.kota-review-new-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: #166534;
+  background: #dcfce7;
+  border: 1px solid #86efac;
+  padding: 2px 7px;
+  border-radius: 6px;
+  margin-left: 6px;
+  text-transform: uppercase;
+}
+
+.kota-review-condition {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #7a3811;
+  background: #fff5eb;
+  border: 1px solid rgba(238, 154, 27, 0.4);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.kota-review-text {
+  font-size: 0.92rem;
+  line-height: 1.66;
+  color: #374151;
+  margin: 0;
+  flex: 1;
+}
+
+.kota-review-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 10px;
+  border-top: 1px solid rgba(238, 154, 27, 0.22);
+  font-size: 0.76rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.kota-review-footer span i {
+  color: #16a34a;
+  margin-right: 4px;
+}
+
+@media (max-width: 640px) {
+  .kota-review-card {
+    width: 310px;
+    padding: 20px 18px;
+  }
+
+  .reviews-marquee-track {
+    animation-duration: 46s;
+  }
+}
