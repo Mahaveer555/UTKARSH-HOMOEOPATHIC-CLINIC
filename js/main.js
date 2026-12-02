@@ -69,7 +69,7 @@ function initMobileMenu() {
   const kridhaDropdowns = document.querySelectorAll('.kridha-dropdown > .kridha-nav-link');
   kridhaDropdowns.forEach(link => {
     link.addEventListener('click', (e) => {
-      if (window.innerWidth <= 1024) {
+      if (window.innerWidth <= 1100) {
         e.preventDefault();
         const parent = link.closest('.kridha-dropdown');
         if (parent) {
